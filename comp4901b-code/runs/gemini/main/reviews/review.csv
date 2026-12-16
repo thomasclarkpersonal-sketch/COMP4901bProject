@@ -1,3 +1,3 @@
 review_id,label,evidence
-601c82d4ae69c19e,ordinary_failure,"The program recomputes a sum over all eligible sizes for each distinct bottom size, which can take quadratic time. The report documents that a longer time limit produced the expected output on one failed case; the other two failures were not diagnosed."
+601c82d4ae69c19e,ordinary_failure,"The program recomputes a sum over all eligible sizes for each distinct bottom size, which can take quadratic time. A sandbox rerun (supplementary/diagnostics/abc388c.json) shows all three failed held-out cases, the three largest, timing out at 3 s and printing the expected output with a 30-second limit."
 f8a0fb8e466468fb,ordinary_failure,"After dropping a white ball, the program keeps an unnecessary negative-value black ball. A diagnostic run with black values (1, -100) and white values (10, 1) printed 0; choosing the black ball worth 1 and the white ball worth 10 gives the optimum of 11."
