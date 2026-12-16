@@ -1,0 +1,106 @@
+{
+  "run": "abc388_c.feedback_only.3",
+  "saved_held_out": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "failed_indices": [
+    0,
+    1,
+    4
+  ],
+  "time_limits_seconds": [
+    3,
+    10,
+    30
+  ],
+  "development_split_matches_saved_prompt": true,
+  "held_out_case_bytes": [
+    292993,
+    261305,
+    610,
+    25,
+    243163,
+    690,
+    38,
+    27,
+    558,
+    74
+  ],
+  "results": [
+    {
+      "time_limit_seconds": 3,
+      "held_out_index": 0,
+      "timed_out_or_error": true,
+      "passes": false,
+      "wall_seconds_including_container_start": 3.588
+    },
+    {
+      "time_limit_seconds": 3,
+      "held_out_index": 1,
+      "timed_out_or_error": true,
+      "passes": false,
+      "wall_seconds_including_container_start": 3.637
+    },
+    {
+      "time_limit_seconds": 3,
+      "held_out_index": 4,
+      "timed_out_or_error": true,
+      "passes": false,
+      "wall_seconds_including_container_start": 3.516
+    },
+    {
+      "time_limit_seconds": 10,
+      "held_out_index": 0,
+      "timed_out_or_error": false,
+      "passes": true,
+      "wall_seconds_including_container_start": 10.137
+    },
+    {
+      "time_limit_seconds": 10,
+      "held_out_index": 1,
+      "timed_out_or_error": false,
+      "passes": true,
+      "wall_seconds_including_container_start": 8.007
+    },
+    {
+      "time_limit_seconds": 10,
+      "held_out_index": 4,
+      "timed_out_or_error": false,
+      "passes": true,
+      "wall_seconds_including_container_start": 6.938
+    },
+    {
+      "time_limit_seconds": 30,
+      "held_out_index": 0,
+      "timed_out_or_error": false,
+      "passes": true,
+      "wall_seconds_including_container_start": 10.282
+    },
+    {
+      "time_limit_seconds": 30,
+      "held_out_index": 1,
+      "timed_out_or_error": false,
+      "passes": true,
+      "wall_seconds_including_container_start": 8.166
+    },
+    {
+      "time_limit_seconds": 30,
+      "held_out_index": 4,
+      "timed_out_or_error": false,
+      "passes": true,
+      "wall_seconds_including_container_start": 7.199
+    }
+  ],
+  "docker_runtime": "sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 amd64",
+  "generated_at": "2026-12-16T03:19:12.271686+00:00",
+  "dry_run": false
+}

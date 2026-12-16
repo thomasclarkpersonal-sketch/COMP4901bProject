@@ -6,11 +6,9 @@ least one held-out case (both feedback-only). Report Section 7 and
 note records what the saved data shows, what it does not show, and exact
 commands to repeat both diagnostics in the project's Docker sandbox.
 
-Status when this note was written: neither diagnostic was re-run. The Docker
-engine and the pinned image were available, but the pinned LiveCodeBench shard
-was not cached (`.cache/livecodebench-test6.jsonl` absent). The abc388_c rerun
-needs that shard. We did not run either diagnostic, so this note contains no
-new execution output. When `docker image inspect` was run on the machine used
+Both diagnostics were re-run on 16 December 2026 with the helper script below,
+and the results are saved in `supplementary/diagnostics/abc396c.json` and
+`supplementary/diagnostics/abc388c.json`. When `docker image inspect` was run on the machine used
 to write this note, it reported the pinned image digest as `amd64`. The
 manifest's `runtime` field records `arm64`, the Apple M4 used for the
 experiment.
@@ -58,8 +56,8 @@ values (10, 1). Program input:
   one white ball, so the constraint holds). The helper confirms this by
   exhaustive search over all valid selections, without using any saved
   program.
-- Saved program: report Section 7.2 and `review.csv` say it printed **0**. The
-  original output was not saved as a file.
+- Saved program: it prints **0** when run in the sandbox
+  (`diagnostics/abc396c.json`), as report Section 7.2 and `review.csv` say.
 - A static trace of the saved program (reading the code, not running it) also
   gives 0. It takes the positive black ball (1) and both positive white balls
   (10, 1): sum 12, 1 black vs 2 white. It then adds the next black ball (-100):
@@ -97,7 +95,9 @@ Run `abc388_c.feedback_only.3`: `check:PASS -> finish`. Final scoring was 4/4
 development and 7/10 held-out, failing held-out indices **[0, 1, 4]**. In
 `dataset.py`, held-out indices 0 and 1 are the two largest remaining eligible
 cases, so two of the three failures are on the largest inputs. Index 4 is
-from the hash-ordered remainder, and its size is not saved. The final program
+from the hash-ordered remainder. The rerun records the case sizes: indices 0, 1
+and 4 are 292,993, 261,305 and 243,163 bytes, the three largest held-out cases;
+the other seven are at most 690 bytes. The final program
 computes `sum(counts[unique_sizes[k]] for k in range(j))` inside the loop over
 distinct sizes. That is quadratic in the number of distinct sizes, with N up
 to 5 x 10^5, which is consistent with a timeout under the 3-second limit. The
@@ -112,9 +112,12 @@ cites the report, and the report cites the review, so neither is independent
 evidence. `short_held_out_counterexamples` in `601c82d4ae69c19e.json` is empty
 because every failed case is over 512 bytes.
 
-TODO (team): if anyone still has the original rerun details (case index, time
-limit, measured time, output), add them here. Otherwise re-run the command
-below with `--save` and cite the saved JSON instead of the earlier rerun.
+The 16 December rerun (`diagnostics/abc388c.json`) replaces it. All three
+failed cases timed out at the 3-second limit, and all three printed the
+expected output with 10-second and 30-second limits. Wall times including
+container start were 6.9 to 10.1 s at the 10-second limit. The rerun used the
+pinned image on an x86-64 machine, not the Apple M4 used for the experiment,
+and `development_split_matches_saved_prompt` was `true`.
 
 Command (requires the cached dataset):
 
