@@ -1,0 +1,14 @@
+# Python bytecode caches
+__pycache__/
+*.pyc
+
+# Pinned LiveCodeBench shard downloaded by `python3 -m test_visibility fetch`
+# (dataset.DEFAULT_PATH = .cache/livecodebench-test6.jsonl, relative to the
+# working directory)
+.cache/
+
+# Runner working files: per-run checkpoints written while a run is in progress
+# (<out>/<split>/checkpoints/, deleted when the run finishes) and the lock
+# files created by storage.lock_directory (<out>/.lock and <out>/<split>/reviews/.lock)
+comp4901b-code/runs/*/*/checkpoints/
+.lock
