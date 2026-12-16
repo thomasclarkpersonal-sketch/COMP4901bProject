@@ -1,0 +1,15 @@
+{
+  "run": "abc396_c.feedback_only.3",
+  "input": "2 2\n1 -100\n10 1\n",
+  "expected_output_by_exhaustive_search": 11,
+  "time_limit_seconds": 3,
+  "docker_runtime": "sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 amd64",
+  "result": {
+    "stdout": "0",
+    "timed_out_or_error": false,
+    "passes": false,
+    "wall_seconds_including_container_start": 0.491
+  },
+  "generated_at": "2026-12-16T03:19:20.700518+00:00",
+  "dry_run": false
+}
