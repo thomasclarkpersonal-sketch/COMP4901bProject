@@ -263,5 +263,6 @@ from LiveCodeBench:
 See the LiveCodeBench dataset card for its licence and terms of use. The
 dataset is not included in this repository; `fetch` downloads it.
 
-TODO (team): choose a licence for the code in this repository and add a
-LICENSE file. There is none yet.
+The code in this repository is released under the MIT License (see `LICENSE`
+in the repository root). The licence covers our code and saved results, not the
+AtCoder problems or the LiveCodeBench data, which keep their own terms.
