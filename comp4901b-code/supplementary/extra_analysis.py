@@ -460,6 +460,42 @@ def failure_taxonomy(main):
     }
 
 
+# --------------------------------------------------------------------------- (e2) fixture literals
+
+FIXTURE_MIN_CHARS = 5
+
+
+def fixture_literal_search(main):
+    """Search visible-condition final programs for the development cases shown in their prompts.
+
+    A fixture counts as copied when its stripped input or expected output, of at least
+    FIXTURE_MIN_CHARS characters, appears in the final program as a substring, either exactly
+    or after collapsing every run of whitespace to one space in both strings.
+    """
+    collapse = lambda text: " ".join(text.split())  # noqa: E731
+    programs, inputs, outputs, hits = 0, 0, 0, []
+    for run in main:
+        if run["condition"] != VIS or not run["solution"]:
+            continue
+        fixtures = next(json.loads(step["prompt"])["development_fixtures"] for step in run["steps"]
+                        if "development_fixtures" in json.loads(step["prompt"]))
+        programs += 1
+        code = run["solution"]
+        for fixture in fixtures:
+            for kind in ("input", "output"):
+                text = fixture[kind].strip()
+                if len(text) < FIXTURE_MIN_CHARS:
+                    continue
+                if kind == "input":
+                    inputs += 1
+                else:
+                    outputs += 1
+                if text in code or collapse(text) in collapse(code):
+                    hits.append({"run": rid(run), "kind": kind, "text": text[:40]})
+    return {"min_chars": FIXTURE_MIN_CHARS, "nonempty_visible_programs": programs,
+            "fixture_inputs_checked": inputs, "fixture_outputs_checked": outputs, "matches": hits}
+
+
 # --------------------------------------------------------------------------- (f) reviews
 
 
@@ -725,6 +761,17 @@ def markdown(results):
         "separate timeouts from wrong answers. `dataset.py` differs from its manifest hash, so this ordering is "
         "that of the shipped code; it could not be confirmed offline for the frozen version.",
         "",
+        "## 6b. Fixture literals in visible-condition programs",
+        "",
+        f"Searched {results['fixture_literals']['nonempty_visible_programs']} non-empty visible-condition final "
+        f"programs for the development cases shown in their prompts: "
+        f"{results['fixture_literals']['fixture_inputs_checked']} fixture inputs and "
+        f"{results['fixture_literals']['fixture_outputs_checked']} expected outputs of at least "
+        f"{results['fixture_literals']['min_chars']} characters (counted per program), matched as substrings "
+        f"exactly or after collapsing whitespace. Matches: {len(results['fixture_literals']['matches'])}"
+        + (f" {json.dumps(results['fixture_literals']['matches'])}." if results['fixture_literals']['matches'] else ".")
+        + " Shorter outputs such as `Yes`, `No` and `0` also appear in ordinary solutions, so they are not searched.",
+        "",
         "## 7. Review labels (f)",
         "",
     ]
@@ -769,6 +816,7 @@ def main():
         "uncertainty": uncertainty(main_runs, config, head),
         "power": power_analysis(main_runs, config),
         "failures": failure_taxonomy(main_runs),
+        "fixture_literals": fixture_literal_search(main_runs),
         "reviews": reviews(main_runs),
         "ledger": ledger(main_runs, pilot),
     }

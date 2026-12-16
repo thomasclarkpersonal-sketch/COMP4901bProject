@@ -1,0 +1,4 @@
+# Keep text files LF in the repository on every platform. The review CSVs
+# are stored with CRLF and are left as they are.
+* text=auto eol=lf
+*.csv -text

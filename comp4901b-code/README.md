@@ -210,7 +210,8 @@ diagnostics behind them are described in `supplementary/diagnostics.md`.
 ## Supplementary analyses
 
 `supplementary/` holds analyses of the saved runs that were added after the
-report. They use only the standard library, call no API, and run no submitted
+report. They use only the standard library and call no API. Apart from
+`sandbox_diagnostic.py` (below), they read the saved runs and run no submitted
 program. Run them from this directory:
 
 ```sh
@@ -232,6 +233,8 @@ seed 4901 for all resampling and takes about 15 seconds. It writes
   report's task bootstrap;
 - simulated power and the minimum detectable effect for this design;
 - a taxonomy of the 18 held-out failures;
+- a search of the visible-condition final programs for copied development
+  cases;
 - the review labels from `review.csv`;
 - the counts and estimated cost of the API ledger entries.
 
@@ -241,7 +244,9 @@ to repeat them. `supplementary/sandbox_diagnostic.py` runs them in the
 project's Docker sandbox. It needs Docker and the pinned image, and the
 abc388_c diagnostic also needs the fetched dataset. `--dry-run` prints what
 would run without starting Docker, and `--save` writes the output to
-`supplementary/diagnostics/`. These diagnostics have not been re-run yet.
+`supplementary/diagnostics/`. Both diagnostics were re-run on 16 December 2026
+on an x86-64 machine, and the results are saved in
+`supplementary/diagnostics/abc388c.json` and `abc396c.json`.
 
 ## Data and attribution
 

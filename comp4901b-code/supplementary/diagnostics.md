@@ -104,18 +104,18 @@ to 5 x 10^5, which is consistent with a timeout under the 3-second limit. The
 run files store only pass/fail per case, not stdout, so they cannot tell a
 timeout from a wrong answer.
 
-Report Section 7.2 says: "On a diagnostic rerun, one failed case produced the
-expected output with a longer time limit." **The original rerun output was not
-saved.** No file in the repository records which case was rerun, the time
-limit used, the runtime or the output. The `review.csv` evidence for this run
-cites the report, and the report cites the review, so neither is independent
-evidence. `short_held_out_counterexamples` in `601c82d4ae69c19e.json` is empty
+The first version of the report said that on a diagnostic rerun one failed
+case produced the expected output with a longer time limit. That rerun was not
+saved: no file recorded which case was rerun, the time limit, the runtime or
+the output. `short_held_out_counterexamples` in `601c82d4ae69c19e.json` is empty
 because every failed case is over 512 bytes.
 
 The 16 December rerun (`diagnostics/abc388c.json`) replaces it. All three
 failed cases timed out at the 3-second limit, and all three printed the
 expected output with 10-second and 30-second limits. Wall times including
-container start were 6.9 to 10.1 s at the 10-second limit. The rerun used the
+container start were 6.9 to 10.1 s at the 10-second limit. Index 0, at 10.1 s,
+is at that limit, so whether it passes at 10 s depends on machine load; the
+report therefore cites the 30-second result. The rerun used the
 pinned image on an x86-64 machine, not the Apple M4 used for the experiment,
 and `development_split_matches_saved_prompt` was `true`.
 
