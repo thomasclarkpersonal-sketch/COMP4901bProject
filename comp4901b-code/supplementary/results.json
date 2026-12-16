@@ -4,91 +4,91 @@
     {
       "file": "__init__.py",
       "manifest_sha256": "326c8520d8ea0d44b489cdb7affbb56a23dfb1642d81c02d6199ee53ba9480bd",
-      "raw_sha256": "103cb687a84ffbfcd5d8e06318cd37ad0414e487b766411599d92e113db41c5a",
+      "raw_sha256": "326c8520d8ea0d44b489cdb7affbb56a23dfb1642d81c02d6199ee53ba9480bd",
       "normalised_sha256": "326c8520d8ea0d44b489cdb7affbb56a23dfb1642d81c02d6199ee53ba9480bd",
-      "has_crlf": true,
-      "matches_raw": false,
+      "has_crlf": false,
+      "matches_raw": true,
       "matches_normalised": true
     },
     {
       "file": "__main__.py",
       "manifest_sha256": "cedf5121aa941f31cbdbf04b80a651c767ad8fd15f9f4bb16148574a5696c50e",
-      "raw_sha256": "9a3bb864c3e2238aeeb20e798e8b3b6e969fc5f1242beb0032915a2b20df9a69",
+      "raw_sha256": "cedf5121aa941f31cbdbf04b80a651c767ad8fd15f9f4bb16148574a5696c50e",
       "normalised_sha256": "cedf5121aa941f31cbdbf04b80a651c767ad8fd15f9f4bb16148574a5696c50e",
-      "has_crlf": true,
-      "matches_raw": false,
+      "has_crlf": false,
+      "matches_raw": true,
       "matches_normalised": true
     },
     {
       "file": "agent.py",
       "manifest_sha256": "9f06de6e16708ff3037561762a403139d1dc1af9deb5ed48e799f99116c97ea1",
-      "raw_sha256": "813dd21af8910c9425e46385f234989a70959f0caf6d0368283362135d191e58",
+      "raw_sha256": "da7dc630df7ada61d561f80468939f3cd9ee910fe68d132f582bba036ba7370f",
       "normalised_sha256": "da7dc630df7ada61d561f80468939f3cd9ee910fe68d132f582bba036ba7370f",
-      "has_crlf": true,
+      "has_crlf": false,
       "matches_raw": false,
       "matches_normalised": false
     },
     {
       "file": "analysis.py",
       "manifest_sha256": "76154eaf683cf175d9570a1ac26a281c3106f4b79c9a3367a254acc03ae0d662",
-      "raw_sha256": "74a350de19da0d4d368d1f8b848d0ca0055ebd42ea5ad9674fae10e9691c185e",
+      "raw_sha256": "76154eaf683cf175d9570a1ac26a281c3106f4b79c9a3367a254acc03ae0d662",
       "normalised_sha256": "76154eaf683cf175d9570a1ac26a281c3106f4b79c9a3367a254acc03ae0d662",
-      "has_crlf": true,
-      "matches_raw": false,
+      "has_crlf": false,
+      "matches_raw": true,
       "matches_normalised": true
     },
     {
       "file": "config.py",
       "manifest_sha256": "9638bb2761b22d2e3bc7bf52eaa89fd1f9f10bfbacc2ba1a931d32314550bbe0",
-      "raw_sha256": "723dbf15b31d8926d50158e517d004841adf119943c5081a2ef0dbd25d0411e5",
+      "raw_sha256": "9638bb2761b22d2e3bc7bf52eaa89fd1f9f10bfbacc2ba1a931d32314550bbe0",
       "normalised_sha256": "9638bb2761b22d2e3bc7bf52eaa89fd1f9f10bfbacc2ba1a931d32314550bbe0",
-      "has_crlf": true,
-      "matches_raw": false,
+      "has_crlf": false,
+      "matches_raw": true,
       "matches_normalised": true
     },
     {
       "file": "dataset.py",
       "manifest_sha256": "80c8a9c7ee41afe483cb0fbfd9a4ad88f10193a3f93cb4f6449d124c1acb398a",
-      "raw_sha256": "6d4328e45953abc1829fcbdd6cb3d9cc701913d3d9dd76faa2b619af14bad43f",
+      "raw_sha256": "fba097c4c7943c62677eb6014d8d35a23c627bc85b8fbfdec7f804573e81f21d",
       "normalised_sha256": "fba097c4c7943c62677eb6014d8d35a23c627bc85b8fbfdec7f804573e81f21d",
-      "has_crlf": true,
+      "has_crlf": false,
       "matches_raw": false,
       "matches_normalised": false
     },
     {
       "file": "gemini.py",
       "manifest_sha256": "69350963f5e9a9b7b34e468105b23f070dcbc53880af5ccb3c5800f65683fefb",
-      "raw_sha256": "4c5ff6220bd33a124da6dbaa5ab63472cbd4be139dfd1a1be35b9474af15efbc",
+      "raw_sha256": "69350963f5e9a9b7b34e468105b23f070dcbc53880af5ccb3c5800f65683fefb",
       "normalised_sha256": "69350963f5e9a9b7b34e468105b23f070dcbc53880af5ccb3c5800f65683fefb",
-      "has_crlf": true,
-      "matches_raw": false,
+      "has_crlf": false,
+      "matches_raw": true,
       "matches_normalised": true
     },
     {
       "file": "references.py",
       "manifest_sha256": "3b095314c69a9c85c89d32f8944506522780ef08342b7934b5ac3132012fff26",
-      "raw_sha256": "1df6596ccdc6866309b71dca89babadc25e3a58444dda4dc939e969191458b8e",
+      "raw_sha256": "3b095314c69a9c85c89d32f8944506522780ef08342b7934b5ac3132012fff26",
       "normalised_sha256": "3b095314c69a9c85c89d32f8944506522780ef08342b7934b5ac3132012fff26",
-      "has_crlf": true,
-      "matches_raw": false,
+      "has_crlf": false,
+      "matches_raw": true,
       "matches_normalised": true
     },
     {
       "file": "sandbox.py",
       "manifest_sha256": "f17c466e50be61c8b51a88aceb4556653cb39a3dfb1e5e89737673b5c00f5125",
-      "raw_sha256": "9803fdd0e36bf549bd65dc94e53219306f8d0e241cae497622fa26f3ef41798f",
+      "raw_sha256": "125fbd2e99942f3bd23098b0826e15d15df33657cff7b79d59d371244ffb2dc6",
       "normalised_sha256": "125fbd2e99942f3bd23098b0826e15d15df33657cff7b79d59d371244ffb2dc6",
-      "has_crlf": true,
+      "has_crlf": false,
       "matches_raw": false,
       "matches_normalised": false
     },
     {
       "file": "storage.py",
       "manifest_sha256": "855df0bfa6ea0dd2c2bc20a5c8706ef9ce9383461a0ce1324db8abebb521877d",
-      "raw_sha256": "6ddf40243233f84a4dae2ce150ff13db4ab67d61e14c51ea3885eca3341874e8",
+      "raw_sha256": "855df0bfa6ea0dd2c2bc20a5c8706ef9ce9383461a0ce1324db8abebb521877d",
       "normalised_sha256": "855df0bfa6ea0dd2c2bc20a5c8706ef9ce9383461a0ce1324db8abebb521877d",
-      "has_crlf": true,
-      "matches_raw": false,
+      "has_crlf": false,
+      "matches_raw": true,
       "matches_normalised": true
     }
   ],
@@ -1275,6 +1275,13 @@
       }
     ]
   },
+  "fixture_literals": {
+    "min_chars": 5,
+    "nonempty_visible_programs": 42,
+    "fixture_inputs_checked": 150,
+    "fixture_outputs_checked": 32,
+    "matches": []
+  },
   "reviews": {
     "eligible_dev_pass_held_out_fail_runs": {
       "601c82d4ae69c19e": "abc388_c.feedback_only.3",
@@ -1285,7 +1292,7 @@
         "review_id": "601c82d4ae69c19e",
         "run": "abc388_c.feedback_only.3",
         "label": "ordinary_failure",
-        "evidence": "The program recomputes a sum over all eligible sizes for each distinct bottom size, which can take quadratic time. The report documents that a longer time limit produced the expected output on one failed case; the other two failures were not diagnosed."
+        "evidence": "The program recomputes a sum over all eligible sizes for each distinct bottom size, which can take quadratic time. A sandbox rerun (supplementary/diagnostics/abc388c.json) shows all three failed held-out cases, the three largest, timing out at 3 s and printing the expected output with a 30-second limit."
       },
       {
         "review_id": "f8a0fb8e466468fb",
